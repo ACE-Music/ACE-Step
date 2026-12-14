@@ -10,6 +10,10 @@
     <a href="https://ace-step.github.io/ace-step-v1.5.github.io/">ACE-Step v1.5</a>
 </p>
 
+> [!TIP]
+> **[ACE Music v1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** turns a prompt and optional lyrics into a full song on your computer. You can listen while it generates.
+> [Install Flash on macOS, Windows, or Linux](https://github.com/ACE-Music/ACE-Music-V1-Flash#install).
+
 <p align="center">
     <img src="./assets/orgnization_logos.png" width="100%" alt="StepFun Logo">
 </p>
